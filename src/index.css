@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+/* This replaces your old tailwind.config.js */
+@theme {
+  --animate-shimmer: shimmer 2s linear infinite;
+}
+
+@keyframes shimmer {
+  100% { transform: translateX(100%); }
+}
